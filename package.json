@@ -137,7 +137,7 @@
     "elkjs": "^0.9.3",
     "express": "^4.21.2",
     "html2canvas": "^1.4.1",
-    "markdown-it": "^14.1.1",
+    "markdown-it": "^14.2.0",
     "markdown-it-container": "^4.0.0",
     "minisearch": "^7.2.0",
     "modern-screenshot": "^4.6.8",
