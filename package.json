@@ -148,7 +148,7 @@
   },
   "devDependencies": {
     "@angular-devkit/build-angular": "20.3.9",
-    "@angular/cli": "20.3.9",
+    "@angular/cli": "20.3.31",
     "@angular/compiler-cli": "20.3.9",
     "@commitlint/cli": "^19.8.1",
     "@commitlint/config-conventional": "^19.8.1",
